@@ -1,6 +1,5 @@
 ### working on...
-quest, a command line tool for knowledge consolidation and distribution.
-
+Quest, a learning platform built around a structural, configurable, graph model of knowledge.
 
 
 ### other profiles
